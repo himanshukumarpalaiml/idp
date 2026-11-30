@@ -1,0 +1,24 @@
+# PostgreSQL for local development.
+# The API defaults to SQLite so Phase 1 runs without this file.
+# To use Postgres: docker compose up -d
+# then set DATABASE_URL=postgresql+psycopg://idp:idp@127.0.0.1:5432/idp
+services:
+  postgres:
+    image: postgres:16
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: idp
+      POSTGRES_PASSWORD: idp
+      POSTGRES_DB: idp
+    ports:
+      - "5432:5432"
+    volumes:
+      - idp_pg:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U idp -d idp"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  idp_pg:

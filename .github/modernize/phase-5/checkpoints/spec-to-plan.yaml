@@ -1,0 +1,11 @@
+requirements:
+  REQ-501:
+    plan_items: ["1.1"]
+  REQ-502:
+    plan_items: ["1.1", "3.1"]
+  REQ-503:
+    plan_items: ["2.1"]
+  REQ-504:
+    plan_items: ["2.1"]
+  REQ-505:
+    plan_items: ["3.1"]

@@ -1,0 +1,84 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #f5f4ee;
+  --foreground: #18211f;
+  --panel: #fffefa;
+  --line: #e5e5dc;
+  --pine: #164b42;
+  --muted: #66716d;
+  --mint: #dceee7;
+  --amber: #e8ad5a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  color: var(--foreground);
+  background:
+    radial-gradient(ellipse at 12% 0%, rgb(220 238 231 / 48%), transparent 30rem),
+    radial-gradient(ellipse at 100% 20%, rgb(242 226 198 / 22%), transparent 27rem),
+    var(--background);
+  font-family: var(--font-geist-sans), "Segoe UI", sans-serif;
+}
+
+button,
+a,
+input,
+select,
+textarea {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button,
+a {
+  transition:
+    color 160ms ease,
+    background-color 160ms ease,
+    border-color 160ms ease,
+    box-shadow 160ms ease,
+    transform 160ms ease;
+}
+
+button:not(:disabled) {
+  cursor: pointer;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+summary:focus-visible {
+  outline: 3px solid rgb(22 75 66 / 35%);
+  outline-offset: 3px;
+}
+
+::placeholder {
+  color: #929b96;
+}
+
+::selection {
+  color: var(--foreground);
+  background: #cce8dc;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

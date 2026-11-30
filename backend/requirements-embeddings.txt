@@ -1,0 +1,3 @@
+# Optional large ML runtime. For CPU-only development, install torch from the
+# PyTorch CPU index first, then install this file.
+sentence-transformers==5.1.1

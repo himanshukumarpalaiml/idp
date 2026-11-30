@@ -1,0 +1,1182 @@
+{
+  "document_id": 13,
+  "query_count": 11,
+  "latency_method": "steady_state; one unmeasured warm-up query per strategy",
+  "strategies": {
+    "bm25": {
+      "precision_at_5": 0.1818181818181818,
+      "recall_at_5": 0.9090909090909091,
+      "mrr": 0.8181818181818182,
+      "avg_latency_ms": 28.12022018373351
+    },
+    "dense": {
+      "precision_at_5": 0.19999999999999998,
+      "recall_at_5": 1.0,
+      "mrr": 0.7727272727272727,
+      "avg_latency_ms": 156.24419481636406
+    },
+    "hybrid_reranker": {
+      "precision_at_5": 0.1818181818181818,
+      "recall_at_5": 0.9090909090909091,
+      "mrr": 0.8636363636363636,
+      "avg_latency_ms": 10983.42637872768
+    }
+  },
+  "queries": [
+    {
+      "question": "Which technologies are listed for the frontend layer?",
+      "answer": "React.js and Next.js 14 with Tailwind CSS.",
+      "relevant_chunk_ids": [
+        "be210c41-9724-4ca8-8cc4-a8ef6d7d4f47"
+      ],
+      "strategies": {
+        "bm25": {
+          "latency_ms": 20.088894991204143,
+          "relevant_retrieved": 1,
+          "reciprocal_rank": 0.5,
+          "retrieved": [
+            {
+              "chunk_id": "e5fb6fde-d970-4f3d-b5e7-2a619d21a40e",
+              "rank": 1,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "be210c41-9724-4ca8-8cc4-a8ef6d7d4f47",
+              "rank": 2,
+              "is_relevant": true
+            },
+            {
+              "chunk_id": "b49cee35-fea1-40c1-9625-c34616e086bd",
+              "rank": 3,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "c2591ad9-bea4-407f-8a36-5f6b51bbf344",
+              "rank": 4,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "7792e542-5370-46ba-9197-f22a1f414f02",
+              "rank": 5,
+              "is_relevant": false
+            }
+          ]
+        },
+        "dense": {
+          "latency_ms": 166.7483409983106,
+          "relevant_retrieved": 1,
+          "reciprocal_rank": 0.3333333333333333,
+          "retrieved": [
+            {
+              "chunk_id": "5d3cebf1-6d3e-4454-b29d-0b317d3bdba9",
+              "rank": 1,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "7792e542-5370-46ba-9197-f22a1f414f02",
+              "rank": 2,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "be210c41-9724-4ca8-8cc4-a8ef6d7d4f47",
+              "rank": 3,
+              "is_relevant": true
+            },
+            {
+              "chunk_id": "46df5fe7-e0f5-438f-a5a6-f0a375f1685c",
+              "rank": 4,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "71d0c991-50c8-4272-9dc2-8591cd470682",
+              "rank": 5,
+              "is_relevant": false
+            }
+          ]
+        },
+        "hybrid_reranker": {
+          "latency_ms": 9137.217288996908,
+          "relevant_retrieved": 1,
+          "reciprocal_rank": 1.0,
+          "retrieved": [
+            {
+              "chunk_id": "be210c41-9724-4ca8-8cc4-a8ef6d7d4f47",
+              "rank": 1,
+              "is_relevant": true
+            },
+            {
+              "chunk_id": "2bc54701-2bfb-410c-a7dc-5daec2f27dc6",
+              "rank": 2,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "46df5fe7-e0f5-438f-a5a6-f0a375f1685c",
+              "rank": 3,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "b49cee35-fea1-40c1-9625-c34616e086bd",
+              "rank": 4,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "7792e542-5370-46ba-9197-f22a1f414f02",
+              "rank": 5,
+              "is_relevant": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "question": "Which components handle background OCR, chunking, and embedding jobs?",
+      "answer": "Celery with Redis is listed for heavy background processing such as OCR, chunking, and embedding.",
+      "relevant_chunk_ids": [
+        "46df5fe7-e0f5-438f-a5a6-f0a375f1685c"
+      ],
+      "strategies": {
+        "bm25": {
+          "latency_ms": 18.698441999731585,
+          "relevant_retrieved": 1,
+          "reciprocal_rank": 1.0,
+          "retrieved": [
+            {
+              "chunk_id": "46df5fe7-e0f5-438f-a5a6-f0a375f1685c",
+              "rank": 1,
+              "is_relevant": true
+            },
+            {
+              "chunk_id": "2bc54701-2bfb-410c-a7dc-5daec2f27dc6",
+              "rank": 2,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "e5fb6fde-d970-4f3d-b5e7-2a619d21a40e",
+              "rank": 3,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "566ad4e7-0ba8-48ed-b7bf-c08f3a5795a2",
+              "rank": 4,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "7792e542-5370-46ba-9197-f22a1f414f02",
+              "rank": 5,
+              "is_relevant": false
+            }
+          ]
+        },
+        "dense": {
+          "latency_ms": 113.09544699906837,
+          "relevant_retrieved": 1,
+          "reciprocal_rank": 1.0,
+          "retrieved": [
+            {
+              "chunk_id": "46df5fe7-e0f5-438f-a5a6-f0a375f1685c",
+              "rank": 1,
+              "is_relevant": true
+            },
+            {
+              "chunk_id": "12b3eeaa-6f59-4ea9-b09d-4d92a76aba34",
+              "rank": 2,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "566ad4e7-0ba8-48ed-b7bf-c08f3a5795a2",
+              "rank": 3,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "be210c41-9724-4ca8-8cc4-a8ef6d7d4f47",
+              "rank": 4,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "e5fb6fde-d970-4f3d-b5e7-2a619d21a40e",
+              "rank": 5,
+              "is_relevant": false
+            }
+          ]
+        },
+        "hybrid_reranker": {
+          "latency_ms": 10917.175780996331,
+          "relevant_retrieved": 1,
+          "reciprocal_rank": 1.0,
+          "retrieved": [
+            {
+              "chunk_id": "46df5fe7-e0f5-438f-a5a6-f0a375f1685c",
+              "rank": 1,
+              "is_relevant": true
+            },
+            {
+              "chunk_id": "2bc54701-2bfb-410c-a7dc-5daec2f27dc6",
+              "rank": 2,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "566ad4e7-0ba8-48ed-b7bf-c08f3a5795a2",
+              "rank": 3,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "7792e542-5370-46ba-9197-f22a1f414f02",
+              "rank": 4,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "5d3cebf1-6d3e-4454-b29d-0b317d3bdba9",
+              "rank": 5,
+              "is_relevant": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "question": "What services are connected in the high-level architecture topology?",
+      "answer": "The topology connects the React/Next.js client, FastAPI gateway, PostgreSQL/Redis, Celery workers, ML subsystems, Qdrant, and a local Qwen 2.5 7B inference engine.",
+      "relevant_chunk_ids": [
+        "5d3cebf1-6d3e-4454-b29d-0b317d3bdba9"
+      ],
+      "strategies": {
+        "bm25": {
+          "latency_ms": 32.092212000861764,
+          "relevant_retrieved": 1,
+          "reciprocal_rank": 1.0,
+          "retrieved": [
+            {
+              "chunk_id": "5d3cebf1-6d3e-4454-b29d-0b317d3bdba9",
+              "rank": 1,
+              "is_relevant": true
+            },
+            {
+              "chunk_id": "e5fb6fde-d970-4f3d-b5e7-2a619d21a40e",
+              "rank": 2,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "b49cee35-fea1-40c1-9625-c34616e086bd",
+              "rank": 3,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "be210c41-9724-4ca8-8cc4-a8ef6d7d4f47",
+              "rank": 4,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "c2591ad9-bea4-407f-8a36-5f6b51bbf344",
+              "rank": 5,
+              "is_relevant": false
+            }
+          ]
+        },
+        "dense": {
+          "latency_ms": 136.1270460038213,
+          "relevant_retrieved": 1,
+          "reciprocal_rank": 1.0,
+          "retrieved": [
+            {
+              "chunk_id": "5d3cebf1-6d3e-4454-b29d-0b317d3bdba9",
+              "rank": 1,
+              "is_relevant": true
+            },
+            {
+              "chunk_id": "46df5fe7-e0f5-438f-a5a6-f0a375f1685c",
+              "rank": 2,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "b49cee35-fea1-40c1-9625-c34616e086bd",
+              "rank": 3,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "7792e542-5370-46ba-9197-f22a1f414f02",
+              "rank": 4,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "be210c41-9724-4ca8-8cc4-a8ef6d7d4f47",
+              "rank": 5,
+              "is_relevant": false
+            }
+          ]
+        },
+        "hybrid_reranker": {
+          "latency_ms": 10869.166335003683,
+          "relevant_retrieved": 1,
+          "reciprocal_rank": 1.0,
+          "retrieved": [
+            {
+              "chunk_id": "5d3cebf1-6d3e-4454-b29d-0b317d3bdba9",
+              "rank": 1,
+              "is_relevant": true
+            },
+            {
+              "chunk_id": "b49cee35-fea1-40c1-9625-c34616e086bd",
+              "rank": 2,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "46df5fe7-e0f5-438f-a5a6-f0a375f1685c",
+              "rank": 3,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "07e3579c-bf22-4e24-828b-976c86e57e51",
+              "rank": 4,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "2bc54701-2bfb-410c-a7dc-5daec2f27dc6",
+              "rank": 5,
+              "is_relevant": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "question": "How many chunks are retrieved before reranking in the query and RAG lane?",
+      "answer": "Hybrid retrieval returns the top 30 chunks before the cross-reranker selects the top five.",
+      "relevant_chunk_ids": [
+        "566ad4e7-0ba8-48ed-b7bf-c08f3a5795a2"
+      ],
+      "strategies": {
+        "bm25": {
+          "latency_ms": 30.82978300517425,
+          "relevant_retrieved": 1,
+          "reciprocal_rank": 1.0,
+          "retrieved": [
+            {
+              "chunk_id": "566ad4e7-0ba8-48ed-b7bf-c08f3a5795a2",
+              "rank": 1,
+              "is_relevant": true
+            },
+            {
+              "chunk_id": "c2591ad9-bea4-407f-8a36-5f6b51bbf344",
+              "rank": 2,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "e5fb6fde-d970-4f3d-b5e7-2a619d21a40e",
+              "rank": 3,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "be210c41-9724-4ca8-8cc4-a8ef6d7d4f47",
+              "rank": 4,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "7792e542-5370-46ba-9197-f22a1f414f02",
+              "rank": 5,
+              "is_relevant": false
+            }
+          ]
+        },
+        "dense": {
+          "latency_ms": 122.80716399254743,
+          "relevant_retrieved": 1,
+          "reciprocal_rank": 0.3333333333333333,
+          "retrieved": [
+            {
+              "chunk_id": "c2591ad9-bea4-407f-8a36-5f6b51bbf344",
+              "rank": 1,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "e5fb6fde-d970-4f3d-b5e7-2a619d21a40e",
+              "rank": 2,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "566ad4e7-0ba8-48ed-b7bf-c08f3a5795a2",
+              "rank": 3,
+              "is_relevant": true
+            },
+            {
+              "chunk_id": "12b3eeaa-6f59-4ea9-b09d-4d92a76aba34",
+              "rank": 4,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "71d0c991-50c8-4272-9dc2-8591cd470682",
+              "rank": 5,
+              "is_relevant": false
+            }
+          ]
+        },
+        "hybrid_reranker": {
+          "latency_ms": 11323.400113004027,
+          "relevant_retrieved": 1,
+          "reciprocal_rank": 1.0,
+          "retrieved": [
+            {
+              "chunk_id": "566ad4e7-0ba8-48ed-b7bf-c08f3a5795a2",
+              "rank": 1,
+              "is_relevant": true
+            },
+            {
+              "chunk_id": "e5fb6fde-d970-4f3d-b5e7-2a619d21a40e",
+              "rank": 2,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "c2591ad9-bea4-407f-8a36-5f6b51bbf344",
+              "rank": 3,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "7792e542-5370-46ba-9197-f22a1f414f02",
+              "rank": 4,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "2bc54701-2bfb-410c-a7dc-5daec2f27dc6",
+              "rank": 5,
+              "is_relevant": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "question": "What child and parent chunk sizes does the structure-aware approach specify?",
+      "answer": "Child chunks are 128 tokens and parent blocks are 512\u20131024 tokens.",
+      "relevant_chunk_ids": [
+        "e5fb6fde-d970-4f3d-b5e7-2a619d21a40e"
+      ],
+      "strategies": {
+        "bm25": {
+          "latency_ms": 26.594277995172888,
+          "relevant_retrieved": 1,
+          "reciprocal_rank": 1.0,
+          "retrieved": [
+            {
+              "chunk_id": "e5fb6fde-d970-4f3d-b5e7-2a619d21a40e",
+              "rank": 1,
+              "is_relevant": true
+            },
+            {
+              "chunk_id": "c2591ad9-bea4-407f-8a36-5f6b51bbf344",
+              "rank": 2,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "566ad4e7-0ba8-48ed-b7bf-c08f3a5795a2",
+              "rank": 3,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "07e3579c-bf22-4e24-828b-976c86e57e51",
+              "rank": 4,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "be210c41-9724-4ca8-8cc4-a8ef6d7d4f47",
+              "rank": 5,
+              "is_relevant": false
+            }
+          ]
+        },
+        "dense": {
+          "latency_ms": 134.56021899764892,
+          "relevant_retrieved": 1,
+          "reciprocal_rank": 1.0,
+          "retrieved": [
+            {
+              "chunk_id": "e5fb6fde-d970-4f3d-b5e7-2a619d21a40e",
+              "rank": 1,
+              "is_relevant": true
+            },
+            {
+              "chunk_id": "c2591ad9-bea4-407f-8a36-5f6b51bbf344",
+              "rank": 2,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "566ad4e7-0ba8-48ed-b7bf-c08f3a5795a2",
+              "rank": 3,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "12b3eeaa-6f59-4ea9-b09d-4d92a76aba34",
+              "rank": 4,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "46df5fe7-e0f5-438f-a5a6-f0a375f1685c",
+              "rank": 5,
+              "is_relevant": false
+            }
+          ]
+        },
+        "hybrid_reranker": {
+          "latency_ms": 10859.571838009288,
+          "relevant_retrieved": 1,
+          "reciprocal_rank": 1.0,
+          "retrieved": [
+            {
+              "chunk_id": "e5fb6fde-d970-4f3d-b5e7-2a619d21a40e",
+              "rank": 1,
+              "is_relevant": true
+            },
+            {
+              "chunk_id": "566ad4e7-0ba8-48ed-b7bf-c08f3a5795a2",
+              "rank": 2,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "2bc54701-2bfb-410c-a7dc-5daec2f27dc6",
+              "rank": 3,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "7792e542-5370-46ba-9197-f22a1f414f02",
+              "rank": 4,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "07e3579c-bf22-4e24-828b-976c86e57e51",
+              "rank": 5,
+              "is_relevant": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "question": "Which Qdrant payload metadata keys are required for page citations?",
+      "answer": "The required keys are document_id, page_number, bounding_box, header_hierarchy, and file_name.",
+      "relevant_chunk_ids": [
+        "c2591ad9-bea4-407f-8a36-5f6b51bbf344"
+      ],
+      "strategies": {
+        "bm25": {
+          "latency_ms": 33.43460899486672,
+          "relevant_retrieved": 1,
+          "reciprocal_rank": 1.0,
+          "retrieved": [
+            {
+              "chunk_id": "c2591ad9-bea4-407f-8a36-5f6b51bbf344",
+              "rank": 1,
+              "is_relevant": true
+            },
+            {
+              "chunk_id": "71d0c991-50c8-4272-9dc2-8591cd470682",
+              "rank": 2,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "46df5fe7-e0f5-438f-a5a6-f0a375f1685c",
+              "rank": 3,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "07e3579c-bf22-4e24-828b-976c86e57e51",
+              "rank": 4,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "e5fb6fde-d970-4f3d-b5e7-2a619d21a40e",
+              "rank": 5,
+              "is_relevant": false
+            }
+          ]
+        },
+        "dense": {
+          "latency_ms": 215.03504298743792,
+          "relevant_retrieved": 1,
+          "reciprocal_rank": 1.0,
+          "retrieved": [
+            {
+              "chunk_id": "c2591ad9-bea4-407f-8a36-5f6b51bbf344",
+              "rank": 1,
+              "is_relevant": true
+            },
+            {
+              "chunk_id": "07e3579c-bf22-4e24-828b-976c86e57e51",
+              "rank": 2,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "46df5fe7-e0f5-438f-a5a6-f0a375f1685c",
+              "rank": 3,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "71d0c991-50c8-4272-9dc2-8591cd470682",
+              "rank": 4,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "e5fb6fde-d970-4f3d-b5e7-2a619d21a40e",
+              "rank": 5,
+              "is_relevant": false
+            }
+          ]
+        },
+        "hybrid_reranker": {
+          "latency_ms": 10805.431112996303,
+          "relevant_retrieved": 1,
+          "reciprocal_rank": 1.0,
+          "retrieved": [
+            {
+              "chunk_id": "c2591ad9-bea4-407f-8a36-5f6b51bbf344",
+              "rank": 1,
+              "is_relevant": true
+            },
+            {
+              "chunk_id": "07e3579c-bf22-4e24-828b-976c86e57e51",
+              "rank": 2,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "46df5fe7-e0f5-438f-a5a6-f0a375f1685c",
+              "rank": 3,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "566ad4e7-0ba8-48ed-b7bf-c08f3a5795a2",
+              "rank": 4,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "71d0c991-50c8-4272-9dc2-8591cd470682",
+              "rank": 5,
+              "is_relevant": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "question": "What vector collection name, vector size, and distance metric are specified?",
+      "answer": "The collection is document_chunks_v1, with 1024-dimensional vectors and cosine distance.",
+      "relevant_chunk_ids": [
+        "07e3579c-bf22-4e24-828b-976c86e57e51"
+      ],
+      "strategies": {
+        "bm25": {
+          "latency_ms": 29.022763003013097,
+          "relevant_retrieved": 1,
+          "reciprocal_rank": 1.0,
+          "retrieved": [
+            {
+              "chunk_id": "07e3579c-bf22-4e24-828b-976c86e57e51",
+              "rank": 1,
+              "is_relevant": true
+            },
+            {
+              "chunk_id": "e5fb6fde-d970-4f3d-b5e7-2a619d21a40e",
+              "rank": 2,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "c2591ad9-bea4-407f-8a36-5f6b51bbf344",
+              "rank": 3,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "566ad4e7-0ba8-48ed-b7bf-c08f3a5795a2",
+              "rank": 4,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "2bc54701-2bfb-410c-a7dc-5daec2f27dc6",
+              "rank": 5,
+              "is_relevant": false
+            }
+          ]
+        },
+        "dense": {
+          "latency_ms": 239.02937700040638,
+          "relevant_retrieved": 1,
+          "reciprocal_rank": 1.0,
+          "retrieved": [
+            {
+              "chunk_id": "07e3579c-bf22-4e24-828b-976c86e57e51",
+              "rank": 1,
+              "is_relevant": true
+            },
+            {
+              "chunk_id": "e5fb6fde-d970-4f3d-b5e7-2a619d21a40e",
+              "rank": 2,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "2bc54701-2bfb-410c-a7dc-5daec2f27dc6",
+              "rank": 3,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "c2591ad9-bea4-407f-8a36-5f6b51bbf344",
+              "rank": 4,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "46df5fe7-e0f5-438f-a5a6-f0a375f1685c",
+              "rank": 5,
+              "is_relevant": false
+            }
+          ]
+        },
+        "hybrid_reranker": {
+          "latency_ms": 10961.972819000948,
+          "relevant_retrieved": 1,
+          "reciprocal_rank": 1.0,
+          "retrieved": [
+            {
+              "chunk_id": "07e3579c-bf22-4e24-828b-976c86e57e51",
+              "rank": 1,
+              "is_relevant": true
+            },
+            {
+              "chunk_id": "46df5fe7-e0f5-438f-a5a6-f0a375f1685c",
+              "rank": 2,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "2bc54701-2bfb-410c-a7dc-5daec2f27dc6",
+              "rank": 3,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "e5fb6fde-d970-4f3d-b5e7-2a619d21a40e",
+              "rank": 4,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "566ad4e7-0ba8-48ed-b7bf-c08f3a5795a2",
+              "rank": 5,
+              "is_relevant": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "question": "Which deployment ports and local language model are specified?",
+      "answer": "The blueprint lists frontend port 3000, backend port 8000, Redis 6379, Qdrant 6333, Ollama 11434, and Qwen2.5-7B-Instruct.",
+      "relevant_chunk_ids": [
+        "b49cee35-fea1-40c1-9625-c34616e086bd"
+      ],
+      "strategies": {
+        "bm25": {
+          "latency_ms": 27.953038006671704,
+          "relevant_retrieved": 1,
+          "reciprocal_rank": 1.0,
+          "retrieved": [
+            {
+              "chunk_id": "b49cee35-fea1-40c1-9625-c34616e086bd",
+              "rank": 1,
+              "is_relevant": true
+            },
+            {
+              "chunk_id": "e5fb6fde-d970-4f3d-b5e7-2a619d21a40e",
+              "rank": 2,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "71d0c991-50c8-4272-9dc2-8591cd470682",
+              "rank": 3,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "5d3cebf1-6d3e-4454-b29d-0b317d3bdba9",
+              "rank": 4,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "be210c41-9724-4ca8-8cc4-a8ef6d7d4f47",
+              "rank": 5,
+              "is_relevant": false
+            }
+          ]
+        },
+        "dense": {
+          "latency_ms": 125.54155100951903,
+          "relevant_retrieved": 1,
+          "reciprocal_rank": 1.0,
+          "retrieved": [
+            {
+              "chunk_id": "b49cee35-fea1-40c1-9625-c34616e086bd",
+              "rank": 1,
+              "is_relevant": true
+            },
+            {
+              "chunk_id": "5d3cebf1-6d3e-4454-b29d-0b317d3bdba9",
+              "rank": 2,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "46df5fe7-e0f5-438f-a5a6-f0a375f1685c",
+              "rank": 3,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "71d0c991-50c8-4272-9dc2-8591cd470682",
+              "rank": 4,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "7792e542-5370-46ba-9197-f22a1f414f02",
+              "rank": 5,
+              "is_relevant": false
+            }
+          ]
+        },
+        "hybrid_reranker": {
+          "latency_ms": 11117.167714997777,
+          "relevant_retrieved": 1,
+          "reciprocal_rank": 1.0,
+          "retrieved": [
+            {
+              "chunk_id": "b49cee35-fea1-40c1-9625-c34616e086bd",
+              "rank": 1,
+              "is_relevant": true
+            },
+            {
+              "chunk_id": "71d0c991-50c8-4272-9dc2-8591cd470682",
+              "rank": 2,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "5d3cebf1-6d3e-4454-b29d-0b317d3bdba9",
+              "rank": 3,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "2bc54701-2bfb-410c-a7dc-5daec2f27dc6",
+              "rank": 4,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "46df5fe7-e0f5-438f-a5a6-f0a375f1685c",
+              "rank": 5,
+              "is_relevant": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "question": "What work is assigned to Phase 5 of the implementation roadmap?",
+      "answer": "Phase 5 covers research evaluation: a Ragas pipeline, BM25/vector/hybrid comparison, OCR WER/CER measurement, and tabulated results.",
+      "relevant_chunk_ids": [
+        "71d0c991-50c8-4272-9dc2-8591cd470682"
+      ],
+      "strategies": {
+        "bm25": {
+          "latency_ms": 28.29921200464014,
+          "relevant_retrieved": 1,
+          "reciprocal_rank": 0.5,
+          "retrieved": [
+            {
+              "chunk_id": "2bc54701-2bfb-410c-a7dc-5daec2f27dc6",
+              "rank": 1,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "71d0c991-50c8-4272-9dc2-8591cd470682",
+              "rank": 2,
+              "is_relevant": true
+            },
+            {
+              "chunk_id": "e5fb6fde-d970-4f3d-b5e7-2a619d21a40e",
+              "rank": 3,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "7792e542-5370-46ba-9197-f22a1f414f02",
+              "rank": 4,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "c2591ad9-bea4-407f-8a36-5f6b51bbf344",
+              "rank": 5,
+              "is_relevant": false
+            }
+          ]
+        },
+        "dense": {
+          "latency_ms": 141.41744900553022,
+          "relevant_retrieved": 1,
+          "reciprocal_rank": 1.0,
+          "retrieved": [
+            {
+              "chunk_id": "71d0c991-50c8-4272-9dc2-8591cd470682",
+              "rank": 1,
+              "is_relevant": true
+            },
+            {
+              "chunk_id": "7792e542-5370-46ba-9197-f22a1f414f02",
+              "rank": 2,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "5d3cebf1-6d3e-4454-b29d-0b317d3bdba9",
+              "rank": 3,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "be210c41-9724-4ca8-8cc4-a8ef6d7d4f47",
+              "rank": 4,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "12b3eeaa-6f59-4ea9-b09d-4d92a76aba34",
+              "rank": 5,
+              "is_relevant": false
+            }
+          ]
+        },
+        "hybrid_reranker": {
+          "latency_ms": 11411.141321004834,
+          "relevant_retrieved": 1,
+          "reciprocal_rank": 0.5,
+          "retrieved": [
+            {
+              "chunk_id": "2bc54701-2bfb-410c-a7dc-5daec2f27dc6",
+              "rank": 1,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "71d0c991-50c8-4272-9dc2-8591cd470682",
+              "rank": 2,
+              "is_relevant": true
+            },
+            {
+              "chunk_id": "7792e542-5370-46ba-9197-f22a1f414f02",
+              "rank": 3,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "46df5fe7-e0f5-438f-a5a6-f0a375f1685c",
+              "rank": 4,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "07e3579c-bf22-4e24-828b-976c86e57e51",
+              "rank": 5,
+              "is_relevant": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "question": "How many ground-truth question-answer pairs does the academic evaluation propose, and what are they based on?",
+      "answer": "It proposes 50 ground-truth query-answer pairs extracted from university handbooks.",
+      "relevant_chunk_ids": [
+        "7792e542-5370-46ba-9197-f22a1f414f02"
+      ],
+      "strategies": {
+        "bm25": {
+          "latency_ms": 30.756517007830553,
+          "relevant_retrieved": 1,
+          "reciprocal_rank": 1.0,
+          "retrieved": [
+            {
+              "chunk_id": "7792e542-5370-46ba-9197-f22a1f414f02",
+              "rank": 1,
+              "is_relevant": true
+            },
+            {
+              "chunk_id": "be210c41-9724-4ca8-8cc4-a8ef6d7d4f47",
+              "rank": 2,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "c2591ad9-bea4-407f-8a36-5f6b51bbf344",
+              "rank": 3,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "e5fb6fde-d970-4f3d-b5e7-2a619d21a40e",
+              "rank": 4,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "71d0c991-50c8-4272-9dc2-8591cd470682",
+              "rank": 5,
+              "is_relevant": false
+            }
+          ]
+        },
+        "dense": {
+          "latency_ms": 167.3237969953334,
+          "relevant_retrieved": 1,
+          "reciprocal_rank": 0.3333333333333333,
+          "retrieved": [
+            {
+              "chunk_id": "e5fb6fde-d970-4f3d-b5e7-2a619d21a40e",
+              "rank": 1,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "2bc54701-2bfb-410c-a7dc-5daec2f27dc6",
+              "rank": 2,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "7792e542-5370-46ba-9197-f22a1f414f02",
+              "rank": 3,
+              "is_relevant": true
+            },
+            {
+              "chunk_id": "c2591ad9-bea4-407f-8a36-5f6b51bbf344",
+              "rank": 4,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "566ad4e7-0ba8-48ed-b7bf-c08f3a5795a2",
+              "rank": 5,
+              "is_relevant": false
+            }
+          ]
+        },
+        "hybrid_reranker": {
+          "latency_ms": 12079.668042992125,
+          "relevant_retrieved": 1,
+          "reciprocal_rank": 1.0,
+          "retrieved": [
+            {
+              "chunk_id": "7792e542-5370-46ba-9197-f22a1f414f02",
+              "rank": 1,
+              "is_relevant": true
+            },
+            {
+              "chunk_id": "2bc54701-2bfb-410c-a7dc-5daec2f27dc6",
+              "rank": 2,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "07e3579c-bf22-4e24-828b-976c86e57e51",
+              "rank": 3,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "71d0c991-50c8-4272-9dc2-8591cd470682",
+              "rank": 4,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "c2591ad9-bea4-407f-8a36-5f6b51bbf344",
+              "rank": 5,
+              "is_relevant": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "question": "Which retrieval metrics and answer-quality measure are shown in the blueprint's comparison?",
+      "answer": "The comparison includes Precision@5, Recall@5, MRR, average latency, and faithfulness score.",
+      "relevant_chunk_ids": [
+        "2bc54701-2bfb-410c-a7dc-5daec2f27dc6"
+      ],
+      "strategies": {
+        "bm25": {
+          "latency_ms": 31.55267301190179,
+          "relevant_retrieved": 0,
+          "reciprocal_rank": 0.0,
+          "retrieved": [
+            {
+              "chunk_id": "e5fb6fde-d970-4f3d-b5e7-2a619d21a40e",
+              "rank": 1,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "566ad4e7-0ba8-48ed-b7bf-c08f3a5795a2",
+              "rank": 2,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "c2591ad9-bea4-407f-8a36-5f6b51bbf344",
+              "rank": 3,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "7792e542-5370-46ba-9197-f22a1f414f02",
+              "rank": 4,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "be210c41-9724-4ca8-8cc4-a8ef6d7d4f47",
+              "rank": 5,
+              "is_relevant": false
+            }
+          ]
+        },
+        "dense": {
+          "latency_ms": 157.0007089903811,
+          "relevant_retrieved": 1,
+          "reciprocal_rank": 0.5,
+          "retrieved": [
+            {
+              "chunk_id": "e5fb6fde-d970-4f3d-b5e7-2a619d21a40e",
+              "rank": 1,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "2bc54701-2bfb-410c-a7dc-5daec2f27dc6",
+              "rank": 2,
+              "is_relevant": true
+            },
+            {
+              "chunk_id": "c2591ad9-bea4-407f-8a36-5f6b51bbf344",
+              "rank": 3,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "71d0c991-50c8-4272-9dc2-8591cd470682",
+              "rank": 4,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "46df5fe7-e0f5-438f-a5a6-f0a375f1685c",
+              "rank": 5,
+              "is_relevant": false
+            }
+          ]
+        },
+        "hybrid_reranker": {
+          "latency_ms": 11335.777799002244,
+          "relevant_retrieved": 0,
+          "reciprocal_rank": 0.0,
+          "retrieved": [
+            {
+              "chunk_id": "71d0c991-50c8-4272-9dc2-8591cd470682",
+              "rank": 1,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "be210c41-9724-4ca8-8cc4-a8ef6d7d4f47",
+              "rank": 2,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "7792e542-5370-46ba-9197-f22a1f414f02",
+              "rank": 3,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "c2591ad9-bea4-407f-8a36-5f6b51bbf344",
+              "rank": 4,
+              "is_relevant": false
+            },
+            {
+              "chunk_id": "e5fb6fde-d970-4f3d-b5e7-2a619d21a40e",
+              "rank": 5,
+              "is_relevant": false
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "queries": [
+    {
+      "question": "How many credits is the Biology course?",
+      "relevant_chunk_ids": [
+        "replace-with-ground-truth-chunk-uuid"
+      ],
+      "document_id": 1,
+      "answer": "Replace with the verified answer"
+    }
+  ]
+}

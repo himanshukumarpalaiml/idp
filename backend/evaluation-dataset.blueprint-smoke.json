@@ -1,0 +1,94 @@
+{
+  "description": "Small manually labeled retrieval smoke-test set based on the Project Execution Blueprint. This is not the independent 50-query university-handbook benchmark described in the blueprint.",
+  "document_id": 13,
+  "queries": [
+    {
+      "question": "Which technologies are listed for the frontend layer?",
+      "relevant_chunk_ids": [
+        "be210c41-9724-4ca8-8cc4-a8ef6d7d4f47"
+      ],
+      "document_id": 13,
+      "answer": "React.js and Next.js 14 with Tailwind CSS."
+    },
+    {
+      "question": "Which components handle background OCR, chunking, and embedding jobs?",
+      "relevant_chunk_ids": [
+        "46df5fe7-e0f5-438f-a5a6-f0a375f1685c"
+      ],
+      "document_id": 13,
+      "answer": "Celery with Redis is listed for heavy background processing such as OCR, chunking, and embedding."
+    },
+    {
+      "question": "What services are connected in the high-level architecture topology?",
+      "relevant_chunk_ids": [
+        "5d3cebf1-6d3e-4454-b29d-0b317d3bdba9"
+      ],
+      "document_id": 13,
+      "answer": "The topology connects the React/Next.js client, FastAPI gateway, PostgreSQL/Redis, Celery workers, ML subsystems, Qdrant, and a local Qwen 2.5 7B inference engine."
+    },
+    {
+      "question": "How many chunks are retrieved before reranking in the query and RAG lane?",
+      "relevant_chunk_ids": [
+        "566ad4e7-0ba8-48ed-b7bf-c08f3a5795a2"
+      ],
+      "document_id": 13,
+      "answer": "Hybrid retrieval returns the top 30 chunks before the cross-reranker selects the top five."
+    },
+    {
+      "question": "What child and parent chunk sizes does the structure-aware approach specify?",
+      "relevant_chunk_ids": [
+        "e5fb6fde-d970-4f3d-b5e7-2a619d21a40e"
+      ],
+      "document_id": 13,
+      "answer": "Child chunks are 128 tokens and parent blocks are 512–1024 tokens."
+    },
+    {
+      "question": "Which Qdrant payload metadata keys are required for page citations?",
+      "relevant_chunk_ids": [
+        "c2591ad9-bea4-407f-8a36-5f6b51bbf344"
+      ],
+      "document_id": 13,
+      "answer": "The required keys are document_id, page_number, bounding_box, header_hierarchy, and file_name."
+    },
+    {
+      "question": "What vector collection name, vector size, and distance metric are specified?",
+      "relevant_chunk_ids": [
+        "07e3579c-bf22-4e24-828b-976c86e57e51"
+      ],
+      "document_id": 13,
+      "answer": "The collection is document_chunks_v1, with 1024-dimensional vectors and cosine distance."
+    },
+    {
+      "question": "Which deployment ports and local language model are specified?",
+      "relevant_chunk_ids": [
+        "b49cee35-fea1-40c1-9625-c34616e086bd"
+      ],
+      "document_id": 13,
+      "answer": "The blueprint lists frontend port 3000, backend port 8000, Redis 6379, Qdrant 6333, Ollama 11434, and Qwen2.5-7B-Instruct."
+    },
+    {
+      "question": "What work is assigned to Phase 5 of the implementation roadmap?",
+      "relevant_chunk_ids": [
+        "71d0c991-50c8-4272-9dc2-8591cd470682"
+      ],
+      "document_id": 13,
+      "answer": "Phase 5 covers research evaluation: a Ragas pipeline, BM25/vector/hybrid comparison, OCR WER/CER measurement, and tabulated results."
+    },
+    {
+      "question": "How many ground-truth question-answer pairs does the academic evaluation propose, and what are they based on?",
+      "relevant_chunk_ids": [
+        "7792e542-5370-46ba-9197-f22a1f414f02"
+      ],
+      "document_id": 13,
+      "answer": "It proposes 50 ground-truth query-answer pairs extracted from university handbooks."
+    },
+    {
+      "question": "Which retrieval metrics and answer-quality measure are shown in the blueprint's comparison?",
+      "relevant_chunk_ids": [
+        "2bc54701-2bfb-410c-a7dc-5daec2f27dc6"
+      ],
+      "document_id": 13,
+      "answer": "The comparison includes Precision@5, Recall@5, MRR, average latency, and faithfulness score."
+    }
+  ]
+}
